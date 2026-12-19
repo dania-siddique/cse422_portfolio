@@ -37,7 +37,7 @@ To rule out a bug, the **identical code** (same preprocessing, same six models, 
 
 The pipeline learns well on real data. The course data simply contains no signal.
 
-## What changed from the original submission
+## Changes made
 
 The original notebook ranked the models on a single 70/30 split and concluded that the Neural Network performed best (35.0%), that the data showed "good separability", and that the clusters were "meaningful". This version:
 
